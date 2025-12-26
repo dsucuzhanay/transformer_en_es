@@ -1,0 +1,10 @@
+# Virtual environment
+transformer/
+
+# Python
+__pycache__/
+
+# Artifacts / data
+datasets/
+models/
+runs/
