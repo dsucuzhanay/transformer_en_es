@@ -2,6 +2,8 @@
 
 This project implements a Transformer-based neural machine translation model trained from scratch. The dataset is downloaded from Hugging Face (opus_books).
 
+![Transformer Architecture](https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1-727x1024.png)
+
 ---
 
 ## Notebooks
